@@ -1,0 +1,5 @@
+review:
+  doc_guidelines:
+    enabled: true
+    max_dirs: 10
+    max_total_chars: 100000
